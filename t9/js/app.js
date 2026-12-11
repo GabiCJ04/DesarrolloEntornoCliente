@@ -89,8 +89,17 @@ document.querySelector("#soloCifras").addEventListener("keydown", (e) => {
   }
 });
 
-// TODO: el atajo. keydown en document: si e.key es "Escape", limpia los registros de los ejercicios 1 y 3,
-//       la casilla #teclas y las etiquetas #tecla y #codigo (vuelven a «–»).
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    limpiarRegistro1();
+    registro3.textContent = "";
+    teclas.value = "";
+    tecla.textContent = "–";
+    codigo.textContent = "–";
+    document.querySelectorAll("#mayus, #ctrl, #alt").forEach((etiqueta) => marcar(etiqueta, false));
+    console.log("Ejercicio 2 · Esc limpia registros y teclado");
+  }
+});
 
 
 // ============================================================
