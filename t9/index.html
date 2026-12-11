@@ -73,7 +73,7 @@
             </div>
             <label for="soloCifras" class="form-label small">Código postal: solo deja escribir cifras</label>
             <input type="text" id="soloCifras" class="form-control" inputmode="numeric" maxlength="5" autocomplete="off" placeholder="18220">
-            <div id="aviso2" class="form-text text-danger"></div>
+            <div id="aviso2" aria-live="polite" class="form-text text-danger"></div>
           </div>
         </section>
       </div>
@@ -122,12 +122,12 @@
         <section id="ej4" class="card h-100 shadow-sm">
           <div class="card-header d-flex align-items-center gap-2">
             <span class="badge text-bg-primary">4</span> Delegación: lista de ideas
-            <span class="ms-auto small">Hechas: <span id="totalIdeas" class="badge text-bg-secondary">0 de 2</span></span>
+            <span class="ms-auto small">Hechas: <span id="totalIdeas" aria-live="polite" class="badge text-bg-secondary">0 de 2</span></span>
           </div>
           <div class="card-body">
             <form id="formIdea" class="mb-3" novalidate>
               <div class="input-group has-validation">
-                <input type="text" id="idea" class="form-control" maxlength="60" autocomplete="off" placeholder="Por ejemplo, repasar el burbujeo">
+                <input type="text" id="idea" aria-label="Nueva idea" class="form-control" maxlength="60" autocomplete="off" placeholder="Por ejemplo, repasar el burbujeo">
                 <button type="submit" class="btn btn-success"><i class="bi bi-plus-lg"></i> Añadir</button>
                 <div class="invalid-feedback">Escribe una idea antes de añadirla.</div>
               </div>
@@ -198,7 +198,7 @@
                 <textarea id="texto5" class="form-control mb-2" rows="4">Llama a Lucía al 612345678 o a la oficina al 958123456. El pedido 2026 llega el lunes; si no, escribe al 711222333.</textarea>
                 <button type="button" id="ocultar" class="btn btn-primary btn-sm"><i class="bi bi-eye-slash"></i> Ocultar teléfonos</button>
                 <p id="resultado5" class="border rounded bg-body-tertiary small p-2 mt-2 mb-1">Aquí aparecerá el texto sin teléfonos.</p>
-                <p id="aviso5" class="small text-body-secondary mb-0"></p>
+                <p id="aviso5" aria-live="polite" class="small text-body-secondary mb-0"></p>
               </div>
             </div>
           </div>
@@ -235,7 +235,7 @@
                 </div>
               </div>
             </form>
-            <p id="saludo" class="fs-5 mt-3 mb-1"></p>
+            <p id="saludo" aria-live="polite" class="fs-5 mt-3 mb-1"></p>
             <p class="small mb-0">Lo que hay en <code>document.cookie</code>: <code id="verCookies"></code></p>
           </div>
         </section>

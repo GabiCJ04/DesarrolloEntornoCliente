@@ -12,7 +12,7 @@ console.log("app.js cargado");
 
 const registro1 = document.querySelector("#registro1");
 
-// Ya está hecha: escribe una línea en el registro del ejercicio 1
+// escribe una línea en el registro del ejercicio 1
 function anotar1(forma, texto) {
   const li = document.createElement("li");
   li.classList.add("list-group-item", "py-1");
@@ -23,7 +23,7 @@ function anotar1(forma, texto) {
   console.log(`Ejercicio 1 · ${forma}: ${texto}`);
 }
 
-// Forma 1: el atributo onclick del HTML llama a esta función. Ya está hecha: es el modelo
+// Forma 1: el atributo onclick del HTML llama a esta función.
 function formaAtributo() {
   anotar1("atributo onclick", "mezcla HTML y JavaScript; solo se ve en código antiguo");
 }
@@ -44,7 +44,7 @@ document.querySelector("#btnUnaVez").addEventListener("click", (e) => {
   e.currentTarget.textContent = "Ya no responde";
 }, { once: true });
 
-// Ya está hecha: vacía el registro (también la usa el atajo del ejercicio 2)
+// vacía el registro (también la usa el atajo del ejercicio 2)
 function limpiarRegistro1() {
   registro1.textContent = "";
 }
@@ -63,7 +63,7 @@ const teclas = document.querySelector("#teclas");
 const tecla = document.querySelector("#tecla");
 const codigo = document.querySelector("#codigo");
 
-// Ya está hecha: enciende (verde) o apaga la etiqueta de una tecla modificadora
+// enciende (verde) o apaga la etiqueta de una tecla modificadora
 function marcar(etiqueta, pulsada) {
   etiqueta.classList.toggle("text-bg-success", pulsada);
   etiqueta.classList.toggle("text-bg-light", !pulsada);
@@ -111,7 +111,7 @@ const verCaptura = document.querySelector("#verCaptura");
 const pararEnMedio = document.querySelector("#pararEnMedio");
 let ultimoEvento = null;
 
-// Ya está hecha: escribe en #registro3 la fase y la caja que está escuchando (e.currentTarget).
+// escribe en #registro3 la fase y la caja que está escuchando (e.currentTarget).
 // El MISMO objeto event viaja por las tres cajas: si llega otro, es un clic nuevo y la lista empieza de cero.
 function anotar3(e, fase) {
   if (e !== ultimoEvento) {
@@ -149,7 +149,7 @@ document.querySelectorAll("#exterior, #medio, #interior").forEach((caja) => {
 const ideas = document.querySelector("#ideas");
 const idea = document.querySelector("#idea");
 
-// Ya está hecha: cuenta las ideas tachadas y escribe «1 de 3» en #totalIdeas
+// cuenta las ideas tachadas y escribe «1 de 3» en #totalIdeas
 function actualizarTotal() {
   const hechas = ideas.querySelectorAll(".text-decoration-line-through").length;
   document.querySelector("#totalIdeas").textContent = `${hechas} de ${ideas.children.length}`;
@@ -259,7 +259,7 @@ const TREINTA_DIAS = 60 * 60 * 24 * 30;                      // max-age va en se
 const formPrefs = document.querySelector("#formPrefs");
 const nombre6 = document.querySelector("#nombre6");
 
-// Ya está hecha: crea o cambia UNA cookie (las demás siguen ahí). Es el modelo para escribirlas
+// crea o cambia UNA cookie (las demás siguen ahí). Es el modelo para escribirlas
 function guardarCookie(nombre, valor) {
   document.cookie = `${nombre}=${encodeURIComponent(valor)}; max-age=${TREINTA_DIAS}; path=/; SameSite=Lax`;
 }
@@ -277,7 +277,7 @@ function borrarCookie(nombre) {
   console.log("Ejercicio 6 · cookie borrada:", nombre);
 }
 
-// Ya está hecha: pone toda la página en tema claro u oscuro (el atributo data-bs-theme de Bootstrap)
+// pone toda la página en tema claro u oscuro (el atributo data-bs-theme de Bootstrap)
 function aplicarTema(tema) {
   document.documentElement.setAttribute("data-bs-theme", tema === "oscuro" ? "dark" : "light");
 }
