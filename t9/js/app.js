@@ -133,6 +133,11 @@ document.querySelectorAll("#exterior, #medio, #interior").forEach((caja) => {
 
   caja.addEventListener("click", (e) => {
     anotar3(e, "burbujeo");
+    if (pararEnMedio.checked && e.currentTarget.id === "medio") {
+      e.stopPropagation();
+      registro3.lastElementChild.append(" → stopPropagation()");
+      console.log("Ejercicio 3 · propagación detenida en medio");
+    }
   });
 });
 
