@@ -10,7 +10,6 @@
 // Ejercicio 1 · Módulos: lo que usa el controlador
 // ============================================================
 
-// TODO: en index.html, cambia el <script> por un módulo: type="module" (y quita defer).
 // TODO: importa aquí lo que usa este archivo, una línea por módulo. Quita las // y ya está:
 // import { crearBebida, anadirExtra } from "./bebidas.js";
 // import { Pedido } from "./pedido.js";
