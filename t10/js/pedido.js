@@ -32,7 +32,7 @@ export class Pedido {
   // ============================================================
 
   suscribir(observador) {
-    // TODO: guarda la función observador en el array this.observadores (con push).
+    this.observadores.push(observador);
   }
 
   notificar() {
