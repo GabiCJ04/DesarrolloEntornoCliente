@@ -40,10 +40,15 @@ class Chocolate {
   }
 }
 
-// TODO (ejercicio 2): tu bebida especial. Copia la clase Cafe y cámbiale tres cosas:
-//   · el nombre de la clase: Especial;
-//   · this.nombre: "Especial [tu nombre]", por ejemplo "Especial Lucía";
-//   · el precio: 1 € más 0,10 € por cada letra de tu primer nombre. Lucía tiene 5 letras: return 1.5;
+class Especial {
+  constructor() {
+    this.nombre = "Especial Gabriel";
+  }
+
+  precio() {
+    return 1.7;
+  }
+}
 
 
 // La Factoría: recibe el tipo como texto (el value de la carta) y devuelve la bebida.
