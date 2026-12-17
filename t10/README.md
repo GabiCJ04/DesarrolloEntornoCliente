@@ -29,4 +29,3 @@ Al pulsar la × del primer especial, `pintarPedido` deja el de caramelo y baja e
 
 Se utilizó un asistente de chatGPT para crear Readme.md
 
-> Antes de entregar, indica la herramienta utilizada y describe qué comprobaste, reescribiste o cambiaste personalmente.
