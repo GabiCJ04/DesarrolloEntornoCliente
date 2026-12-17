@@ -1,8 +1,7 @@
 /*
-  Tarea 10 · DWEC · [Tu nombre y apellidos]
+  Tarea 10 · DWEC · Gabriel Cruz Jiménez
   vista.js: la VISTA. Solo pinta: recibe el pedido y lo enseña en la página.
   Las funciones pintar… y anotar son observadores: se suscriben al pedido en app.js.
-  Viene hecho, menos tu observador firmar(), al final (ejercicio 3).
 */
 
 // 1.4 → "1,40 €"
