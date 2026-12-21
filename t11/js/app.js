@@ -48,7 +48,7 @@ function marcarTodosLeidos() {
 // ============================================================
 $(function () {
   pintarAvisos();
-  $("#marcarLeidos").on("click", marcarTodosLeidos);   // así se engancha un evento con jQuery
+  $("#marcarLeidos").on("click", marcarTodosLeidos);
 
 
   // ----------------------------------------------------------
@@ -68,7 +68,6 @@ $(function () {
       aviso.toggle(aviso.text().toLowerCase().includes(texto));
     });
   });
-  //     según si su .text() incluye el texto buscado
 
 
   // ----------------------------------------------------------
