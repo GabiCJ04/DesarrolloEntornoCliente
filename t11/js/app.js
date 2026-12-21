@@ -74,7 +74,9 @@ $(function () {
   // ----------------------------------------------------------
   // Bloque 3 · Formulario  (ejercicio 3)
   // ----------------------------------------------------------
-  // TODO: #abrirNuevo abre y cierra #panelNuevo con .slideToggle()
+  $("#abrirNuevo").on("click", function () {
+    $("#panelNuevo").stop(true, true).slideToggle();
+  });
 
   // TODO: al escribir en #tituloAviso, se le quita is-invalid
 
