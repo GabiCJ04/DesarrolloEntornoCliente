@@ -90,6 +90,17 @@ $(function () {
     if (titulo === "") {
       return;
     }
+
+    const aviso = {
+      id: Date.now(),
+      titulo: titulo,
+      categoria: $("#categoriaAviso").val(),
+      texto: $("#textoAviso").val().trim(),
+    };
+    avisos.unshift(aviso);
+    $("#lista").prepend(crearAviso(aviso));
+    actualizarContador();
+    console.log("Aviso publicado:", aviso);
   });
 
 
