@@ -126,9 +126,15 @@ $(function () {
   // ----------------------------------------------------------
   // Bloque 5 · Borrar con efecto  (ejercicio 5)
   // ----------------------------------------------------------
-  // TODO: un solo on("click", ".btn-close", …) en #lista (delegación: vale también para los avisos nuevos)
-  //   - el aviso con $(this).closest(".aviso") y su id con .data("id")
-  //   - fuera del array con filter()
-  //   - .fadeOut(300, function () { … }) y, al terminar, $(this).remove() y actualizarContador()
-  //   - un console.log con el id borrado
+  // La delegación también cubre los avisos que se acaban de publicar.
+  $("#lista").on("click", ".btn-close", function () {
+    const aviso = $(this).closest(".aviso");
+    const id = aviso.data("id");
+    avisos = avisos.filter((item) => item.id !== id);
+    aviso.fadeOut(300, function () {
+      $(this).remove();
+      actualizarContador();
+      console.log("Aviso borrado:", id);
+    });
+  });
 });
