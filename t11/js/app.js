@@ -61,9 +61,13 @@ $(function () {
     console.log("Tamaño:", boton.text());
   });
 
-  // TODO: on("input") en #buscar:
-  //   - el texto con $(this).val(), sin espacios y en minúsculas
-  //   - recorre los .aviso con .each() y muestra u oculta cada uno con .toggle(true/false),
+  $("#buscar").on("input", function () {
+    const texto = $(this).val().trim().toLowerCase();
+    $(".aviso").each(function () {
+      const aviso = $(this);
+      aviso.toggle(aviso.text().toLowerCase().includes(texto));
+    });
+  });
   //     según si su .text() incluye el texto buscado
 
 
