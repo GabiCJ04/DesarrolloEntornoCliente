@@ -100,6 +100,8 @@ $(function () {
     avisos.unshift(aviso);
     $("#lista").prepend(crearAviso(aviso));
     actualizarContador();
+    this.reset();
+    $("#panelNuevo").stop(true, true).slideUp();
     console.log("Aviso publicado:", aviso);
   });
 
