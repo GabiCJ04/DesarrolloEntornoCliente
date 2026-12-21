@@ -109,11 +109,18 @@ $(function () {
   // ----------------------------------------------------------
   // Bloque 4 · Preguntas frecuentes  (ejercicio 4)
   // ----------------------------------------------------------
-  // TODO: on("click") en las .pregunta:
-  //   - ¿estaba abierta? Mira su atributo aria-expanded con .attr()
-  //   - todas las preguntas: aria-expanded "false" y su .signo con "+" (.find())
-  //   - todas las respuestas: .slideUp()
-  //   - si no estaba abierta: la suya, aria-expanded "true" y "−", y su respuesta con .next() y .slideDown()
+  $(".pregunta").on("click", function () {
+    const pregunta = $(this);
+    const abierta = pregunta.attr("aria-expanded") === "true";
+
+    // Guardamos el estado antes de cerrar las demás respuestas.
+    $(".pregunta").attr("aria-expanded", "false").find(".signo").text("+");
+    $(".respuesta").stop(true, true).slideUp();
+    if (!abierta) {
+      pregunta.attr("aria-expanded", "true").find(".signo").text("−");
+      pregunta.next().stop(true, true).slideDown();
+    }
+  });
 
 
   // ----------------------------------------------------------
