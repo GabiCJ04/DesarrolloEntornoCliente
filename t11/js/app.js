@@ -131,6 +131,8 @@ $(function () {
     const aviso = $(this).closest(".aviso");
     const id = aviso.data("id");
     avisos = avisos.filter((item) => item.id !== id);
+    // Bootstrap fija la opacidad con !important. Conservamos su valor inicial para el efecto.
+    aviso.css("opacity", aviso.css("opacity")).removeClass("opacity-50");
     aviso.fadeOut(300, function () {
       $(this).remove();
       actualizarContador();
