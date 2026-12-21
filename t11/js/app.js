@@ -38,8 +38,8 @@ function actualizarContador() {
 
 // Todos los avisos, más claros
 function marcarTodosLeidos() {
-  // TODO: la clase opacity-50 a todos los .aviso, en una línea y sin forEach
-  // TODO: un console.log con cuántos avisos se han marcado
+  const leidos = $(".aviso").addClass("opacity-50");
+  console.log("Marcados como leídos:", leidos.length);
 }
 
 
