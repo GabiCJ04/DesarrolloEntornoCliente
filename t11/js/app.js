@@ -31,8 +31,9 @@ function pintarAvisos() {
 
 // El número de avisos en la etiqueta y el mensaje «No hay avisos» si no queda ninguno
 function actualizarContador() {
-  // TODO: cuenta los .aviso con .length y escríbelo en #total con .text()
-  // TODO: #sinAvisos lleva d-none si hay avisos: .toggleClass("d-none", condición)
+  const total = $(".aviso").length;
+  $("#total").text(total);
+  $("#sinAvisos").toggleClass("d-none", total > 0);
 }
 
 // Todos los avisos, más claros
