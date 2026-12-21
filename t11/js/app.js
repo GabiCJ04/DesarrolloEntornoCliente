@@ -54,10 +54,12 @@ $(function () {
   // ----------------------------------------------------------
   // Bloque 2 · Eventos  (ejercicio 2)
   // ----------------------------------------------------------
-  // TODO: un solo on("click") para los tres botones .tamano:
-  //   - a #lista se le quitan "small fs-5" y se le pone la clase del botón: $(this).data("clase")
-  //   - el botón pulsado, active; sus hermanos, sin active: .siblings()
-  //   - un console.log con el texto del botón
+  $(".tamano").on("click", function () {
+    const boton = $(this);
+    $("#lista").removeClass("small fs-5").addClass(boton.data("clase"));
+    boton.addClass("active").siblings().removeClass("active");
+    console.log("Tamaño:", boton.text());
+  });
 
   // TODO: on("input") en #buscar:
   //   - el texto con $(this).val(), sin espacios y en minúsculas
