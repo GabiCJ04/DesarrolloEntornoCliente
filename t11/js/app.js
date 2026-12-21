@@ -78,15 +78,19 @@ $(function () {
     $("#panelNuevo").stop(true, true).slideToggle();
   });
 
-  // TODO: al escribir en #tituloAviso, se le quita is-invalid
+  $("#tituloAviso").on("input", function () {
+    $(this).removeClass("is-invalid");
+  });
 
-  // TODO: on("submit") en #formAviso, como en vanilla.js:
-  //   - e.preventDefault()
-  //   - el título con .val().trim(); is-invalid con .toggleClass(…, titulo === ""); si está vacío, return
-  //   - el objeto del aviso (id: Date.now(), titulo, categoria y texto con .val())
-  //   - avisos.unshift(aviso), $("#lista").prepend(crearAviso(aviso)) y actualizarContador()
-  //   - this.reset() (this es el formulario) y cierra el panel con .slideUp()
-  //   - un console.log con el aviso publicado
+  $("#formAviso").on("submit", function (e) {
+    e.preventDefault();
+    const campo = $("#tituloAviso");
+    const titulo = campo.val().trim();
+    campo.toggleClass("is-invalid", titulo === "");
+    if (titulo === "") {
+      return;
+    }
+  });
 
 
   // ----------------------------------------------------------
